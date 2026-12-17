@@ -53,7 +53,7 @@ services:
     # Healthcheck comes from the image (goredis -healthcheck -> /readyz).
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     restart: unless-stopped
     command:
       - --config.file=/etc/prometheus/prometheus.yml
